@@ -1,0 +1,85 @@
+.card {
+    width: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Hover effect for fashion feel */
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Product Image */
+.card-img-top {
+    object-fit: contain;
+    padding: 10px;
+    background-image: linear-gradient(to left, #ffe6f0, #fff0f5);
+
+    /* ✅ Added for same image size */
+    height: 200px;
+    width: 100%;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+
+/* Button styling */
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Text styling */
+h1 {
+    color: #d63384;  /* pink fashion color */
+
+    /* ✅ Added center + background */
+    text-align: center;
+    background-color:aquamarine;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 50%;
+    margin: 20px auto;
+}
+h2 {
+    color:white;
+}
+p {
+    font-size: 0.9rem;
+}
+
+/* ✅ Added full background color */
+body {
+    background-color: #f8e1e7;
+}
+/* FULL PAGE BACKGROUND */
+body {
+    background-color: #f8e1e7 !important;
+}
+
+/* TITLE MIDDLE + BACKGROUND COLOR */
+h1 {
+    text-align: center !important;
+    background-color: #d63384 !important;
+    color: rgb(255, 255, 255) !important;
+    padding: 10px !important;
+    border-radius: 10px !important;
+    width: 50% !important;
+    margin: 20px auto !important;
+}
+
+/* ALL IMAGES SAME SIZE */
+.card-img-top {
+    height: 200px !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
